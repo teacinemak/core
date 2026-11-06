@@ -2,7 +2,7 @@
   "name": "@teacinemak/core",
   "version": "1.0.2",
   "description": "Core utilities and shared setup",
-  "type": "commonjs",
+  "type": "module",
   "publishConfig": {
     "access": "public"
   },
@@ -15,6 +15,6 @@
     "@trivago/prettier-plugin-sort-imports": "6.0.2"
   },
   "exports": {
-    "prettier": "./src/prettier.config.mjs"
+    "./prettier": "./src/prettier.config.mjs"
   }
 }
